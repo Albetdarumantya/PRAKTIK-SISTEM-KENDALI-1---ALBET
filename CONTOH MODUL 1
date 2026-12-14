@@ -1,0 +1,91 @@
+>> % CONTOH 1.1
+>> % A. DEFINISIKAN POLYNOMIAL
+>> % B. HITUNG AKAR POLYNOMIAL
+>> % C. HITUNG NILAI POLYNIMIAL UNTUK = 1
+>> % p(t) = t^-2t+1
+>> % SOLUSI 
+>> p = [1 -2 1]
+
+p = 1×3
+     1     -2     1
+
+>> r=roots(p)
+
+r = 2×1
+     1
+     1
+
+>> pvalue = polyval(p,1)
+
+pvalue =
+
+     0
+
+>> % CONTOH 1.2
+>> % A. UBAH POLYNOMINAL SIMBOLIK MENJADI MATRIKS POLYNOMINAL
+>> % B. UBAH KEMBALI MATRIKS POLYNOMINAL MENJADI POLYNOMINAL SIMBOLIK
+>> % p(t) = t^+2t+6
+ 
+>> syms t
+>> sym = t^3+2*t+6
+ 
+sym =
+ 
+t^3 + 2*t + 6
+ 
+>> poly =sym2poly(sym)
+
+poly = 1×4
+     1     0     2     6
+
+>>  symgain = poly2sym(poly)
+ 
+symgain =
+ 
+x^3 + 2*x + 6
+     
+
+>> % CONNTOH 1.3
+>> % A. EKSTRAK KOEFISIEN POLYNOMIAL
+>> % p(t)=8^6+4t^5-2t^3+7t+2
+>> % SOLUSI
+>> syms t
+>> p=8*t^6+4t^5-2*t^3+7*t+2
+ p=8*t^6+4t^5-2*t^3+7*t+2
+          
+p =
+ 
+8*t^6 + 4*t^5 - 2*t^3 + 7*t + 2
+ 
+>> coeff=coeffs(p)
+ 
+coeff =
+ 
+[2, 7, -2, 4, 8]
+ 
+>> 
+
+>> % CONTOH 1.4
+>> % p(s) = (3s^2+2s+1)(s+4) p(s)=3s^3+14s^2+9s+4
+>> p=[3 2 1]
+
+p = 1×3
+     3     2     1
+
+>> q = [1 4]
+
+q = 1×2
+     1     4
+
+>> n=conv(p,q)
+
+n = 1×4
+     3     14     9     4
+
+>> p_val=polyval(n,-5)
+
+p_val =
+
+   -66
+
+>> 
