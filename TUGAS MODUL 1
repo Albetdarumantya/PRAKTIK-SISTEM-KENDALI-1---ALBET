@@ -1,0 +1,38 @@
+>> % SOAL 1
+>> p1=[1 5 3 10]
+
+p1 = 1×4
+     1     5     3     10
+
+>> p2=[1 7 5 8 15 ]
+
+p2 = 1×5
+     1     7     5     8     15
+
+>> p3=[1 15 10 6 3 9]
+
+p3 = 1×6
+     1     15     10     6     3     9
+
+>> % SOLUSI A
+>> p1_value = polyval(p1,2)
+
+p1_value =
+
+    44
+
+>> % SOLUSI B
+>> p2_value = polyval(p2,2)
+
+p2_value =
+
+   123
+
+>> % SOLUSI C
+>> p3_value = polyval(p3,3)
+
+p3_value =
+
+        1800
+
+>> 
