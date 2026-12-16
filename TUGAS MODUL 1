@@ -1,38 +1,229 @@
 >> % SOAL 1
->> p1=[1 5 3 10]
+>> p1 = [1 5 3 10]
 
 p1 = 1×4
      1     5     3     10
 
->> p2=[1 7 5 8 15 ]
+>> p2 = [1 7 5 8 15]
 
 p2 = 1×5
      1     7     5     8     15
 
->> p3=[1 15 10 6 3 9]
+>> p3 = [1 15 10 6 3 9]
 
 p3 = 1×6
      1     15     10     6     3     9
 
 >> % SOLUSI A
+>> % TENTUKAN NILAI UNTUK P1 (X) = 2
 >> p1_value = polyval(p1,2)
 
 p1_value =
 
     44
 
->> % SOLUSI B
 >> p2_value = polyval(p2,2)
 
 p2_value =
 
    123
 
->> % SOLUSI C
 >> p3_value = polyval(p3,3)
 
 p3_value =
 
         1800
+
+>> % SOLUSI B
+>> hasil_p1 = conv(p1,p2)
+
+hasil_p1 = 1×8
+     1     12     43     64     140     149     125     150
+
+>> hasil_p2 = conv(hasil_p1,p3)
+
+hasil_p2 = 1×13
+     1     27     233     835     1605     3192     4381     4934     5390     3957     2616     1575     1350
+
+>> hasil_p2 =
+ hasil_p2 =
+           ↑
+Error: Unexpected end of line. Check for missing or extra characters.
+ 
+>> % SOLUSI C
+>> hasil_p3 = deconv(hasil_p1,p3)
+
+hasil_p3 = 1×3
+     1     -3     78
+
+>> >> % SOAL 2
+>> % MENDEFINISIKAN SETIAP POLYMONIAL DALAM BENTUK VEKTOR
+>> p1 = [1 2 -3 7 -8 7]
+
+p1 = 1×6
+     1     2     -3     7     -8     7
+
+>> p1_value = polyval(p1,2)
+
+p1_value =
+
+    59
+
+>> p2 = [1 3 -5 9 11]
+
+p2 = 1×5
+     1     3     -5     9     11
+
+>> p2_value = polyval(p2,2)
+
+p2_value =
+
+    49
+
+>> p3 = [1 -2 -3 9]
+
+p3 = 1×4
+     1     -2     -3     9
+
+>> p_value = polyval(p3,2)
+
+p_value =
+
+     3
+
+>> p4 = [1 -5 13]
+
+p4 = 1×3
+     1     -5     13
+
+>> p4_value = polyval(p4,2)
+
+p4_value =
+
+     7
+
+>> p5 = [1 5]
+
+p5 = 1×2
+     1     5
+
+>> p5_value = polyval(p5,2)
+
+p5_value =
+
+     7
+
+>> >> % SOAL 3
+>> % MENGHITUNG AKAR POLYNOMIAL
+>> % SOLUSI A
+>> p1 = 1 8 5 4 3 2 1 1]
+ p1 = 1 8 5 4 3 2 1 1]
+        ↑
+Error: Unexpected '8'. Check for missing multiplication operator, missing or unbalanced delimiters, or other syntax error. To construct
+matrices, use brackets instead of parentheses.
+ 
+>> p1 = [1 8 5 4 3 2 1 1]
+
+p1 = 1×8
+     1     8     5     4     3     2     1     1
+
+>> akar_p1 = roots(p1)
+
+akar_p1 = 7×1 complex
+     -7.3898 + 0.0000i
+     -0.6570 + 0.3613i
+     -0.6570 - 0.3613i
+      0.4268 + 0.5473i
+      0.4268 - 0.5473i
+     -0.0749 + 0.7030i
+     -0.0749 - 0.7030i
+
+>> % SOLUSI B
+>> p2 = [-6 7 15 -10 -8 7 15]
+
+p2 = 1×7
+     -6     7     15     -10     -8     7     15
+
+>> akar_p2 = roots(p2)
+
+akar_p2 = 6×1 complex
+      1.9880 + 0.0000i
+      0.8787 + 0.6825i
+      0.8787 - 0.6825i
+     -1.3263 + 0.0000i
+     -0.6263 + 0.6113i
+     -0.6263 - 0.6113i
+
+>> % SOLUSI C
+>> p3 = [1 -13 10 12 8 -15]
+
+p3 = 1×6
+     1     -13     10     12     8     -15
+
+>> akar_p3 = roots(p3)
+
+akar_p3 = 5×1 complex
+     12.0867 + 0.0000i
+     -0.7057 + 0.7061i
+     -0.7057 - 0.7061i
+      1.4875 + 0.0000i
+      0.8371 + 0.0000i
+
+>> % SOLUSI D
+>> p4 = [1 7 12 -25 8]
+
+p4 = 1×5
+     1     7     12     -25     8
+
+>> akar_p4 = roots(p)
+Unrecognized function or variable 'p'.
+ 
+>> kar_p4 = roots(p4)
+
+kar_p4 = 4×1 complex
+     -4.1331 + 2.2411i
+     -4.1331 - 2.2411i
+      0.8305 + 0.0000i
+      0.4358 + 0.0000i
+
+>> % SOLUSI E 
+>> p5 = [1 15 -23 105]
+
+p5 = 1×4
+     1     15     -23     105
+
+>> akar_p5 = roots(p5)
+
+akar_p5 = 3×1 complex
+     -16.7477 + 0.0000i
+       0.8738 + 2.3465i
+       0.8738 - 2.3465i
+
+>> % SOLUSI F 
+>> p6 = [1 -18 23]
+
+p6 = 1×3
+     1     -18     23
+
+>> akar_p6 = roots(p)
+Unrecognized function or variable 'p'.
+ 
+>> akar_p6 = roots(p6)
+
+akar_p6 = 2×1
+     16.6158
+      1.3842
+
+>> % SOLUSI G
+>> p7 = [1 7]
+
+p7 = 1×2
+     1     7
+
+>> akar_p7 = roots(p7)
+
+akar_p7 =
+
+    -7
 
 >> 
