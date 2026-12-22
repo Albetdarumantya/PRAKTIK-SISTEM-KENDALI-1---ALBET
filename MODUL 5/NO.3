@@ -1,0 +1,52 @@
+>> % SOAL 3
+>> % FUNGSI TRANSFER
+>> num1 = [ 1 0 ]
+
+num1 = 1×2
+     1     0
+
+>> den1 = [ 1 12 32 ]
+
+den1 = 1×3
+     1     12     32
+
+>> sys = tf(num1,den1)
+
+sys = 
+
+         s
+  ---------------
+  s^2 + 12 s + 32
+ 
+Continuous-time transfer function.
+Model Properties
+>> % NILAI Z P K
+>> [z,p,k] = tf2zp(num1,den1)
+
+z =
+
+     0
+
+
+p = 2×1
+     -8
+     -4
+
+
+k =
+
+     1
+
+>> sys = zpk(z,p,k)
+
+sys = 
+
+       s
+  -----------
+  (s+8) (s+4)
+ 
+Continuous-time zero/pole/gain model.
+Model Properties
+>> pzmap(sys)
+>> grid on
+>> 
